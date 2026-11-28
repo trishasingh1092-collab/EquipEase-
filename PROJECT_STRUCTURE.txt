@@ -1,0 +1,14 @@
+EquipEase/
+├── src/
+│   ├── Main.java
+│   ├── App.java
+│   ├── DataStore.java
+│   ├── User.java
+│   ├── Student.java
+│   ├── Admin.java
+│   ├── Equipment.java
+│   ├── LoanRequest.java
+│   └── LendingRecord.java
+├── data/                 (created automatically on first save)
+├── out/                  (created when you compile)
+└── README.md
